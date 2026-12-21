@@ -412,7 +412,7 @@ export const PORTFOLIO = {
         "Data Structures & Algorithms",
         "CSS3 Grid",
       ],
-      repoUrl: "https://github.com/InsouciantPrithvi",
+      repoUrl: "https://github.com/InsouciantPrithvi/Algo-Vizzz",
       challenge:
         "Understanding graph traversal trade-offs—visited order, unweighted vs. weighted shortest paths, and heuristic pruning in A*—is far clearer visually than from pseudocode alone.",
       approach: [
