@@ -1,0 +1,137 @@
+.hero {
+  padding-block: clamp(3.75rem, 8vw, 6.75rem) clamp(2.5rem, 5vw, 4rem);
+}
+
+.layout {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  max-width: 820px;
+}
+
+.metaRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem 1.25rem;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--ink-muted);
+}
+
+.metaStrong {
+  color: var(--ink);
+  font-weight: 550;
+}
+
+.metaSep {
+  color: var(--border-strong);
+}
+
+.title {
+  font-size: clamp(2.4rem, 5.4vw, 4.1rem);
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  line-height: 1.06;
+  color: var(--ink);
+}
+
+.subtitle {
+  font-size: clamp(1.05rem, 1.8vw, 1.22rem);
+  line-height: 1.62;
+  color: var(--ink-secondary);
+  max-width: 660px;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  padding-top: 0.25rem;
+}
+
+.availability {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem 1.5rem;
+  font-size: 0.85rem;
+  color: var(--ink-muted);
+}
+
+.socialLinks {
+  display: inline-flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.socialLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.84rem;
+  font-weight: 500;
+  color: var(--ink-secondary);
+  border-bottom: 1px solid transparent;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.socialLink:hover {
+  color: var(--ink);
+  border-bottom-color: var(--ink);
+}
+
+/* Editorial hairline impact strip — no boxed card clutter */
+.impactStrip {
+  margin-top: clamp(3rem, 6vw, 4.5rem);
+  padding-top: 2rem;
+  border-top: 1px solid var(--border);
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.5rem 2rem;
+}
+
+@media (max-width: 820px) {
+  .impactStrip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 460px) {
+  .impactStrip {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+}
+
+.metricItem {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.metricValue {
+  font-family: var(--font-display);
+  font-size: clamp(1.6rem, 2.8vw, 2.15rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+
+.metricLabel {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--accent-ink);
+  font-weight: 550;
+}
+
+.metricDetail {
+  font-size: 0.84rem;
+  color: var(--ink-muted);
+  line-height: 1.45;
+  margin-top: 0.1rem;
+}
