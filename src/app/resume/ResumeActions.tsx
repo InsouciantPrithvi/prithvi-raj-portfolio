@@ -36,7 +36,7 @@ export function ResumeActions() {
           className="btn btn-secondary"
         >
           <Download size={14} aria-hidden="true" />
-          <span>Download Original PDF</span>
+          <span>Download PDF Resume</span>
         </a>
         <button
           type="button"

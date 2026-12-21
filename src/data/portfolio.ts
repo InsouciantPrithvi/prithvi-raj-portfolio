@@ -81,7 +81,7 @@ export interface EducationItem {
 
 export const PORTFOLIO = {
   /** Replace with your real Vercel or custom domain after deploying. */
-  siteUrl: process.env.NEXT_PUBLIC_SITE_URL || "https://prithvi-raj-ui.vercel.app",
+  siteUrl: process.env.NEXT_PUBLIC_SITE_URL || "https://prithvi-raj-portfolio.vercel.app",
 
   /** Brand & Identity */
   profile: {
