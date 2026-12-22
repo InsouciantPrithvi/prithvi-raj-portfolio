@@ -92,11 +92,11 @@ export const PORTFOLIO = {
     role: "Frontend Software Engineer (React.js)",
     headline: "Building reliable, fast React interfaces that scale in production.",
     subheadline:
-      "Frontend Software Engineer with 2+ years of experience owning end-to-end React.js and JavaScript applications—from reusable component architecture and Redux state management to REST API workflows and rendering performance.",
+      "Frontend Software Engineer with 2.5+ years of production experience at Digit Insurance owning end-to-end React.js and JavaScript applications—from reusable component architecture and Redux state management to REST API workflows and rendering performance.",
     location: "Bengaluru, India",
     availability: "Open to Frontend / React UI Engineer opportunities",
     noticePeriod: "Available to discuss",
-    yearsExperience: "2+ yrs",
+    yearsExperience: "2.5+ yrs",
     preferredLocations: "Bengaluru · Hybrid / Remote",
     email: "prith15viraj@gmail.com",
     phone: "+91 6299923849",
@@ -139,7 +139,7 @@ export const PORTFOLIO = {
   /** Executive summary shown in the Recruiter 30-Second Brief dialog */
   recruiterBrief: {
     elevatorPitch:
-      "Frontend Software Engineer with 2+ years of experience building production web applications using React.js and JavaScript. Experienced in end-to-end frontend ownership, reusable component development, state management (Redux & Context API), REST API integration, performance optimization, unit testing, and production issue resolution.",
+      "Frontend Software Engineer with 2.5+ years of experience at Digit Insurance building production web applications using React.js, JavaScript (ES6+), Next.js, and TypeScript. Experienced in end-to-end frontend ownership, reusable component development, state management (Redux & Context API), REST API integration, performance optimization, unit testing, and production issue resolution.",
     strengths: [
       "Owns production frontend features end-to-end at Digit Insurance supporting 10,000+ users across 200+ internal team projects.",
       "Strong React fundamentals: reusable component patterns, memoization to minimize unnecessary re-renders, Redux/Context state architecture, and large dataset rendering optimization.",
